@@ -57,3 +57,20 @@ Benchmark and latency figures are our own measurements; see [method and caveats]
 [hello@vektormemory.com](mailto:hello@vektormemory.com) · [Security](https://vektormemory.com/security) · [Privacy](https://vektormemory.com/privacy)
 
 </div>
+
+## LoCoMo, December 2026
+
+All 1,540 questions (categories 1 to 4), one run, research setup.
+
+| Question type | Our grading prompt | Mem0's public prompt |
+|---|---|---|
+| Single-hop | 93.0% | 96.1% |
+| Temporal | 89.1% | 95.6% |
+| Multi-hop | 74.1% | 93.6% |
+| Open-domain | 66.7% | 76.0% |
+| All | 87.1% | 94.3% |
+
+Answers: DeepSeek V4.1 Flash. Grader: GLM-5.3-Flash. Memory: local search for up to 150 notes with extra searches written by the model. About 8,300 tokens per answer; median local search 18 ms.
+
+The answering rules were chosen from missed questions in the same set and include steps the app does not use, so read the score as optimistic. [Setup and limits](https://vektormemory.com/research#locomo-2026-12).
+
