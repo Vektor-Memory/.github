@@ -32,6 +32,8 @@ A memory SDK, CLI and MCP server, with a Windows app.
 
 Commercial licence, from $9 a month. Download it from [vektormemory.com](https://vektormemory.com/downloads).
 
+**New in 2.0.15:** research answers with paper citations, Draft3D (words to printable parts), Desk voice control with approval, personas and groups. [Changelog](https://vektormemory.com/docs/changelog#v2015)
+
 ## Cloak
 
 Bundled with Slipstream: SSH with an approval gate and rollback, headless browser fetch, and an AES-256 encrypted credential vault, exposed as MCP tools.
